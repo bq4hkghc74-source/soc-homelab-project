@@ -36,13 +36,14 @@ These logs demonstrate how process activity is recorded and can be monitored for
 ## Screenshots
 
 ### EVTX Parsing Output
-(eventviewer_4688.png)
+![Parser Output](parser_output.png)
 
 ### Event Viewer (Event ID 4688)
-(eventviewer_4688.png)
+![Event Viewer](eventviewer_4688.png)
 
 ### Python Parser Code
-(parser_code.png)
+![Parser code](parser_code.png)
+
 
 ---
 
