@@ -36,7 +36,7 @@ These logs demonstrate how process activity is recorded and can be monitored for
 ## Screenshots
 
 ### EVTX Parsing Output
-(Add your screenshot here)
+(eventviewer_4688.png)
 
 ### Event Viewer (Event ID 4688)
 (Add your screenshot here)
